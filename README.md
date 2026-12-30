@@ -3,7 +3,8 @@
 **English** · [Bahasa Indonesia](README.id.md)
 
 System profiles and source documents for transliterating Arabic into Latin script, collected by the
-**Ba Alawi Masters Heritage Trust**. These are the references behind [translit.maktaba.ws](https://translit.maktaba.ws).
+**Ba Alawi Masters Heritage Trust**. These are the references behind [translit.maktaba.ws](https://translit.maktaba.ws)
+and its open-source engine, [arabic-transliterator](https://github.com/baalwi-heritage/arabic-transliterator).
 
 ## System profiles
 

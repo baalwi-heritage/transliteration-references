@@ -3,7 +3,8 @@
 [English](README.md) · **Bahasa Indonesia**
 
 Profil sistem dan dokumen sumber untuk transliterasi Arab–Latin, dihimpun oleh **Ba Alawi Masters Heritage Trust**.
-Dokumen-dokumen ini menjadi rujukan [translit.maktaba.ws](https://translit.maktaba.ws).
+Dokumen-dokumen ini menjadi rujukan [translit.maktaba.ws](https://translit.maktaba.ws) dan mesin terbukanya,
+[arabic-transliterator](https://github.com/baalwi-heritage/arabic-transliterator).
 
 ## Profil sistem
 
